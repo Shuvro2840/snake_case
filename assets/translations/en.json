@@ -1,0 +1,18 @@
+{
+  "app_title": "Notices",
+  "filter_all": "All",
+  "filter_unread": "Unread",
+  "category_all": "All",
+  "category_classes": "Classes",
+  "category_exams": "Exams",
+  "category_general": "General",
+  "mark_all_read": "Mark all read",
+  "badge_new": "New",
+  "empty_title": "No notices yet",
+  "empty_subtitle": "New notices from your school show up here",
+  "caught_up_title": "You're all caught up",
+  "error_title": "Couldn't load notices",
+  "error_subtitle": "Check your connection and try again.",
+  "retry": "Retry",
+  "mark_read_failed": "Couldn't mark as read"
+}

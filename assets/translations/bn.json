@@ -1,0 +1,18 @@
+{
+  "app_title": "নোটিশ",
+  "filter_all": "সবগুলো",
+  "filter_unread": "অপঠিত",
+  "category_all": "সব ক্যাটাগরি",
+  "category_classes": "ক্লাস",
+  "category_exams": "পরীক্ষা",
+  "category_general": "সাধারণ",
+  "mark_all_read": "সব পঠিত করুন",
+  "badge_new": "নতুন",
+  "empty_title": "এখনও কোনো নোটিশ নেই",
+  "empty_subtitle": "স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+  "caught_up_title": "সব নোটিশ পড়া হয়ে গেছে",
+  "error_title": "নোটিশ লোড করা যায়নি",
+  "error_subtitle": "সংযোগ পরীক্ষা করে আবার চেষ্টা করুন।",
+  "retry": "আবার চেষ্টা করুন",
+  "mark_read_failed": "পঠিত হিসেবে চিহ্নিত করা যায়নি"
+}
